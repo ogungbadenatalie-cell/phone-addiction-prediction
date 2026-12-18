@@ -1,0 +1,22 @@
+ultimate guide to the perfect eda. 
+1 . do the shape and info to understand the feel of the dataset
+2. do the df.isna().sum() to know the number of missing columns and understand why they're missing 
+3. for description: df['column'].describe()
+a. mean vs median; id far apart the adta is skewed
+b. 75% vs max: the 75 percent represent most of the data , and if the 75 is significantly smaller than the max, then the data is too skewed
+c. check for min. too negative or whatever 
+d. std vs mean: if std is higher it means a few values are dominating the whole data 
+
+4. plot each column alone using histograms to check for any skewed data or anything . used to check for distributions , skews and gaps
+sns.histplot(df['column'], bins = 50) ( for one numeric column ) # to make histograms
+
+5. use scatter plots and boxplots and to understand the correlation between the data . its used to check for trends and clusters
+sns.scatterplot(data= name of database, x = first column , y = second column ) to make scatterplots
+plt.show()
+6. sns.boxplot(x=df['column'])  to make boxplots for one column to check for the ,median and for outliers
+plt.show()
+sns.boxplot(data=df,x=column1, y=column2) boxplots for two columns
+plt.show()
+7. to check all the plots at once you can do
+df.hist(bins = 30, figsoze=(12,8))
+plt.show()
